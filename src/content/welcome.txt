@@ -1,0 +1,42 @@
+WELCOME PAGE - OB365 School
+
+Hero Section:
+- Main Heading: "Welcome to the Future"
+- Subheading: "Where tradition meets innovation, and every student becomes a pioneer of tomorrow"
+- Call-to-action: "Begin Your Journey"
+
+What Makes Us Different Section:
+1. AI-Powered Learning
+   - Personalized education paths using artificial intelligence
+
+2. Global Curriculum
+   - CBSE curriculum enhanced with international perspectives
+
+3. Future-Ready Skills
+   - 21st century skills integrated into traditional subjects
+
+4. Innovation Labs
+   - State-of-the-art makerspaces and research facilities
+
+CBSE Affiliation & Partners:
+- CBSE
+- Microsoft Education
+- Google for Education
+- Cambridge International
+- UNESCO
+- British Council
+
+Alumni Testimonials:
+1. Dr. Rajesh Sharma (IIT Delhi Professor, Class of 2010)
+   - "Golden Grove didn't just educate me; it transformed my thinking and prepared me for global challenges."
+
+2. Priya Mehta (Google Software Engineer, Class of 2015)
+   - "The tech-integrated learning at Golden Grove gave me the edge I needed in the competitive tech world."
+
+3. Arjun Patel (World Bank Economist, Class of 2012)
+   - "The holistic education approach here shaped my analytical thinking and global perspective."
+
+Call to Action Section:
+- Heading: "Ready to Shape Tomorrow?"
+- Description: "Join thousands of students who are already living in the future of education"
+- Buttons: "Apply Now" and "Watch Our Story"

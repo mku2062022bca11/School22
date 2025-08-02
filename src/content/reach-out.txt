@@ -1,0 +1,88 @@
+REACH OUT PAGE - OB365 School
+
+Hero Section:
+- Main Heading: "Reach Out"
+- Subheading: "Connect with us - We're here to support your educational journey every step of the way"
+
+Contact Information:
+1. Visit Us
+   - OB365 School
+   - Sector 15, Gurugram
+   - Haryana - 122001
+   - India
+
+2. Call Us
+   - +91 98765 43210
+   - +91 98765 43211
+   - Toll Free: 1800-123-4567
+
+3. Email Us
+   - info@goldengrove.edu
+   - admissions@goldengrove.edu
+   - principal@goldengrove.edu
+
+4. Office Hours
+   - Monday - Friday: 8:00 AM - 5:00 PM
+   - Saturday: 9:00 AM - 2:00 PM
+   - Sunday: Closed
+
+Contact Form Fields:
+- Full Name (required)
+- Email Address (required)
+- Phone Number
+- Subject (required): Admission Inquiry, Academic Information, Transport Services, Feedback, Other
+- Message (required)
+
+Staff Directory:
+
+Administration:
+- Dr. Sunita Agarwal (Principal): principal@goldengrove.edu, +91 98765 43210
+- Mr. Vikram Singh (Vice Principal): viceprincipal@goldengrove.edu, +91 98765 43211
+- Ms. Priya Sharma (Admin Officer): admin@goldengrove.edu, +91 98765 43212
+
+Academics:
+- Dr. Rajesh Kumar (Academic Coordinator): academic@goldengrove.edu, +91 98765 43213
+- Mrs. Meera Patel (Senior Teacher - Science): science@goldengrove.edu, +91 98765 43214
+- Mr. Arjun Gupta (Head of Mathematics): math@goldengrove.edu, +91 98765 43215
+
+Student Affairs:
+- Ms. Kavya Reddy (Student Counselor): counselor@goldengrove.edu, +91 98765 43216
+- Mr. Rohit Sharma (Sports Coordinator): sports@goldengrove.edu, +91 98765 43217
+- Mrs. Neha Jain (Activities Coordinator): activities@goldengrove.edu, +91 98765 43218
+
+Support Services:
+- Mr. Deepak Singh (Transport Manager): transport@goldengrove.edu, +91 98765 43219
+- Ms. Ritu Agrawal (Accounts Manager): accounts@goldengrove.edu, +91 98765 43220
+- Mr. Suresh Kumar (Maintenance Head): maintenance@goldengrove.edu, +91 98765 43221
+
+Transport Routes & Timings:
+1. Route A - North Gurugram
+   Areas: Sector 1-10, DLF Phase 1-2, Cyber City
+   Pickup Times: 7:15 AM, 7:30 AM, 7:45 AM
+
+2. Route B - South Gurugram
+   Areas: Sector 25-35, Golf Course Road, Sohna Road
+   Pickup Times: 7:00 AM, 7:20 AM, 7:40 AM
+
+3. Route C - East Gurugram
+   Areas: Sector 40-50, IFFCO Chowk, Huda City Center
+   Pickup Times: 7:10 AM, 7:25 AM, 7:35 AM
+
+4. Route D - West Gurugram
+   Areas: Sector 15-25, MG Road, Galleria Market
+   Pickup Times: 7:20 AM, 7:35 AM, 7:50 AM
+
+Parent Helpline:
+- Emergency Helpline: +91 98765 43210
+- Available Hours:
+  Monday - Friday: 24/7
+  Saturday: 8:00 AM - 8:00 PM
+  Sunday: 10:00 AM - 6:00 PM
+- Quick Email: emergency@goldengrove.edu (Response within 30 minutes)
+
+Social Media:
+- Facebook, Instagram, Twitter, LinkedIn, YouTube, WhatsApp
+
+Call to Action:
+- Description: "Have questions? We're here to help!"
+- Button: "Start a Conversation"

@@ -1,0 +1,62 @@
+STUDENT PULSE PAGE - OB365 School
+
+Hero Section:
+- Main Heading: "Student Pulse"
+- Subheading: "The heartbeat of our school - where student voices, creativity, and achievements come alive"
+
+Student Chronicles (Blog Posts):
+1. "My Journey Through the Science Fair" by Ananya Sharma, Grade X (March 15, 2024)
+   - "Participating in the annual science fair opened my eyes to the wonders of innovation..."
+
+2. "House Championship Victory" by Rohan Gupta, Grade XI (March 10, 2024)
+   - "Our Blue House's victory in the inter-house championship was a testament to teamwork..."
+
+3. "Art Exhibition Success" by Kavya Reddy, Grade IX (March 8, 2024)
+   - "The annual art exhibition showcased incredible talent from students across all grades..."
+
+4. "Community Service Day" by Arjun Singh, Grade XII (March 5, 2024)
+   - "Our visit to the local orphanage taught us valuable lessons about giving back..."
+
+A Day in the Life at Golden Grove:
+7:00 AM - Morning Assembly: Start the day with motivational thoughts and announcements
+8:00 AM - Interactive Classes: Engaging lessons with smart boards and digital tools
+12:00 PM - Lunch & Recreation: Nutritious meals and playtime with friends
+2:00 PM - Lab Sessions: Hands-on experiments and practical learning
+3:30 PM - Extra-Curriculars: Music, dance, sports, and club activities
+
+House System & Student Council:
+1. Sapphire House
+   - Motto: "Wisdom Through Knowledge"
+   - Captain: Priya Patel, Grade XII
+   - Achievements: Inter-House Quiz Champions, Best Academic Performance, Science Fair Winners
+
+2. Emerald House
+   - Motto: "Growth Through Unity"
+   - Captain: Vikram Sharma, Grade XI
+   - Achievements: Sports Championship, Environmental Award, Community Service Leaders
+
+3. Ruby House
+   - Motto: "Courage Through Action"
+   - Captain: Ananya Gupta, Grade XII
+   - Achievements: Cultural Fest Winners, Drama Competition, Leadership Excellence
+
+4. Topaz House
+   - Motto: "Excellence Through Innovation"
+   - Captain: Rohan Mehta, Grade XI
+   - Achievements: Innovation Award, Tech Fest Champions, Debate Competition
+
+Competitions & Festivals:
+1. Annual Science Fair - Showcasing innovative projects and scientific discoveries
+2. Inter-House Sports Meet - Athletic excellence and sportsmanship competition
+3. Cultural Extravaganza - Celebrating diversity through music, dance, and drama
+4. Tech Innovation Challenge - Coding, robotics, and digital innovation showcase
+
+Cultural Highlights:
+1. Annual Day Celebration - A spectacular showcase of student talents
+2. International Food Festival - Celebrating global cultures through cuisine
+3. Music Concert Series - Student orchestras and individual performances
+
+Call to Action:
+- Heading: "Join Our Vibrant Community"
+- Description: "Become part of a community where every student's voice matters and talents shine"
+- Buttons: "Share Your Story" and "Join a Club"

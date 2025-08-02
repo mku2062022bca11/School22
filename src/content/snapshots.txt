@@ -1,0 +1,72 @@
+SNAPSHOTS PAGE - OB365 School
+
+Hero Section:
+- Main Heading: "Snapshots"
+- Subheading: "Capturing moments that matter - A visual journey through our vibrant school life"
+
+Event Gallery Categories:
+- All Events
+- Academic
+- Sports
+- Cultural
+- Events
+- Community
+
+Media Gallery Events:
+1. Annual Sports Day Championship (Sports, March 2024)
+   - Students competing in various athletic events showcasing sportsmanship and excellence
+
+2. Science Fair Innovation Showcase (Academic, February 2024)
+   - Young scientists presenting their groundbreaking projects and research
+
+3. Cultural Festival Celebration (Cultural, March 2024)
+   - Students performing traditional dances and music from around the world
+
+4. Graduation Ceremony 2024 (Events, March 2024)
+   - Celebrating the achievements of our graduating class
+
+5. Inter-House Quiz Competition (Academic, February 2024)
+   - Brilliant minds competing in the ultimate test of knowledge
+
+6. Environmental Awareness Campaign (Community, January 2024)
+   - Students leading the charge for environmental conservation
+
+7. Art Exhibition Opening (Cultural, February 2024)
+   - Showcasing incredible artistic talents of our creative students
+
+8. Basketball Championship Final (Sports, March 2024)
+   - Thrilling final match of the inter-school basketball tournament
+
+School Newsletter:
+1. Golden Grove Gazette - March 2024 (12 Pages)
+   Highlights: Academic Excellence Awards, New STEM Lab Opening, Student Leadership Program
+
+2. Golden Grove Gazette - February 2024 (10 Pages)
+   Highlights: Science Fair Winners, Cultural Week Celebrations, Parent-Teacher Conference
+
+3. Golden Grove Gazette - January 2024 (8 Pages)
+   Highlights: New Year Resolutions, Winter Sports Results, Alumni Success Stories
+
+Video Highlights:
+1. Annual Day 2024 - Grand Finale (45:32, 12.5K views)
+2. Science Fair Documentary (28:15, 8.2K views)
+3. Sports Day Highlights 2024 (22:48, 15.7K views)
+4. Student Council Election Speeches (31:20, 6.9K views)
+
+Student Art & Projects:
+1. "Abstract Expressions" by Ananya Sharma, Grade XI (Painting)
+   - A vibrant exploration of emotions through color and form
+
+2. "Sustainable Future" by Rohan Patel, Grade X (Digital Art)
+   - Environmental awareness through digital creativity
+
+3. "Cultural Heritage" by Priya Gupta, Grade XII (Mixed Media)
+   - Celebrating our rich cultural traditions and values
+
+4. "Innovation Lab Model" by Science Club, Grade IX-XII (3D Model)
+   - Collaborative project showcasing future learning spaces
+
+Call to Action:
+- Heading: "Share Your Golden Grove Moments"
+- Description: "Have amazing photos or projects to share? We'd love to feature your memories in our gallery"
+- Buttons: "Submit Your Photos" and "View Alumni Gallery"

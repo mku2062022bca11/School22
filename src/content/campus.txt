@@ -1,0 +1,59 @@
+OUR WORLD-CLASS CAMPUS PAGE - OB365 School
+
+Hero Section:
+- Main Heading: "Our World-Class Campus"
+- Subheading: "Step into a world where innovation meets inspiration across 15 acres of educational excellence"
+
+Virtual Campus Tour Views:
+1. Main Campus Overview - Bird's eye view of our sprawling 15-acre campus
+2. Academic Block - Modern classrooms with smart board technology
+3. Sports Arena - Championship-grade sports facilities
+4. Garden Campus - Eco-friendly green spaces for outdoor learning
+
+Smart Learning Environments:
+1. Digital Learning Centers
+   - State-of-the-art computer labs with latest technology and AI-powered learning tools
+   Features: 300+ Computers, AI Learning Platform, Coding Labs, Robotics Center
+
+2. Advanced Science Labs
+   - Fully equipped physics, chemistry, and biology laboratories for hands-on experiments
+   Features: Modern Equipment, Safety Standards, Research Facilities, Digital Microscopes
+
+3. Sports Complex
+   - World-class sports facilities including indoor and outdoor courts and fields
+   Features: Olympic Pool, Basketball Courts, Football Ground, Indoor Gymnasium
+
+4. Smart Libraries
+   - Digital and traditional libraries with vast collection and quiet study spaces
+   Features: 50,000+ Books, Digital Resources, Study Pods, Reading Rooms
+
+Interactive Parent Portal Features:
+- Real-time attendance tracking
+- Daily activity updates
+- Academic progress reports
+- Campus facility booking
+- Emergency notifications
+
+QR Scan Portal Demo:
+- Description: "Use our innovative QR code system to access real-time information about your child's activities, assignments, and campus facilities."
+- Call to Action: "Try our demo QR codes placed throughout the campus"
+
+Safety First Initiative:
+1. 24/7 CCTV Surveillance - Complete campus monitoring with AI-powered security systems
+2. Biometric Access Control - Secure entry and exit tracking for all students and staff
+3. Medical Emergency Response - On-campus medical facility with trained nursing staff
+4. Fire Safety Systems - Advanced fire detection and suppression systems throughout campus
+5. GPS-Enabled Transport - Real-time tracking of all school buses with parent app integration
+6. Secure Campus Perimeter - Gated campus with professional security personnel
+
+Campus Address:
+OB365 School
+Sector 15, Gurugram
+Haryana - 122001, India
+Phone: +91 98765 43210
+Email: info@goldengrove.edu
+
+Call to Action:
+- Heading: "Experience Our Campus"
+- Description: "Schedule a personalized campus tour and see why Golden Grove is the perfect choice for your child's education"
+- Buttons: "Book Campus Tour" and "Virtual Tour"
